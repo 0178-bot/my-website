@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій сайт на GitHub</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background: linear-gradient(to right, #8e9eab, #eef2f3);
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+        .emoji {
+            font-size: 2em;
+        }
+        .link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .link:hover {
+            background: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 Вітаю на моєму сайті!</h1>
+        <p class="emoji">🚀</p>
+        <h2>Цей сайт завантажено через GitHub Pages</h2>
+        <p>Я щойно створив свій перший репозиторій та завантажив файли.</p>
+        <p>Тепер цей сайт доступний для всіх у інтернеті!</p>
+        
+        <h3>Що далі:</h3>
+        <ul style="text-align: left; display: inline-block;">
+            <li>Додам CSS-стилі</li>
+            <li>Завантажу картинки</li>
+            <li>Створю більше сторінок</li>
+        </ul>
+        
+        <p>Сайт створено: <strong>сьогодні</strong></p>
+        <a href="#" class="link">Мій GitHub</a>
+    </div>
+</body>
+</html>
